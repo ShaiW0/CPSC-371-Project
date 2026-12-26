@@ -1,4 +1,4 @@
-# CPSC371_project_theartificialartificialintelligenceintelligenceagency
+# CPSC_371_Project
 
 Dependencies: torch and numpy
 <br>
